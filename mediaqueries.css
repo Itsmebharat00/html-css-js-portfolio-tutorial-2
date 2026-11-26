@@ -47,6 +47,16 @@
   }
 }
 
+@media screen and (max-width: 800px) {
+  #projects .about-containers {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+  #projects .article-container {
+    height: 190px;
+  }
+}
+
 @media screen and (max-width: 600px) {
   #contact,
   footer {

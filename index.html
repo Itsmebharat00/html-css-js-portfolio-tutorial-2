@@ -1,77 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bharat Singh | Web Developer</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
-  </head>
-  <body>
-    <nav id="desktop-nav">
-      <div class="logo">Bharat Singh</div>
-      <div>
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Bharat Singh | Web Developer — MERN stack portfolio. Neog Camp 2022 batch alumnus building secure, scalable, and intuitive web applications." />
+  <meta name="keywords" content="Bharat Singh, Web Developer, MERN, React, Node.js, Express, MongoDB, Portfolio" />
+  <meta property="og:title" content="Bharat Singh | Web Developer" />
+  <meta property="og:description"
+    content="Full-stack web developer and Neog Camp 2022 batch alumnus building secure, scalable, and intuitive web applications." />
+  <meta property="og:type" content="website" />
+  <title>Bharat Singh | Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+
+<body>
+  <a href="#main-content" class="skip-to-content">Skip to main content</a>
+  <nav id="desktop-nav">
+    <div class="logo">Bharat Singh</div>
+    <button class="theme-toggle" aria-label="Toggle dark mode" onclick="toggleTheme()">
+      <span class="theme-icon">🌙</span>
+    </button>
+    <div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <nav id="hamburger-nav">
+    <div class="logo">Bharat Singh</div>
+    <button class="theme-toggle" aria-label="Toggle dark mode" onclick="toggleTheme()">
+      <span class="theme-icon">🌙</span>
+    </button>
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
       </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">Bharat Singh</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
+      <div class="menu-links">
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
       </div>
-    </nav>
+    </div>
+  </nav>
+  <main id="main-content">
     <section id="profile">
       <div class="section__pic-container">
-        <img
-          src="./assets/bharat-avatar.png"
-          alt="Bharat Singh profile picture"
-          class="profile-pic"
-        />
+        <img src="./assets/bharat-avatar.png" alt="Bharat Singh profile picture" class="profile-pic" />
       </div>
       <div class="section__text">
         <p class="section__text__p1">Hello, I'm</p>
         <h1 class="title profile-name">Bharat Singh</h1>
         <p class="section__text__p2">Web Developer</p>
         <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./assets/resume-example.pdf')"
-          >
-            Download CV
-          </button>
           <button class="btn btn-color-1" onclick="location.href='./#contact'">
             Contact Info
           </button>
         </div>
         <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://linkedin.com/'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/Itsmebharat00'"
-          />
+          <img src="./assets/linkedin.png" alt="My LinkedIn profile" class="icon"
+            onclick="location.href='https://linkedin.com/'" />
+          <img src="./assets/github.png" alt="My Github profile" class="icon"
+            onclick="location.href='https://github.com/Itsmebharat00'" />
         </div>
       </div>
     </section>
@@ -80,46 +79,32 @@
       <h1 class="title">About Me</h1>
       <div class="section-container">
         <div class="section__pic-container">
-          <img
-            src="./assets/bharat-avatar.png"
-            alt="Bharat Singh profile picture"
-            class="about-pic"
-          />
+          <img src="./assets/bharat-avatar.png" alt="Bharat Singh profile picture" class="about-pic" />
         </div>
         <div class="about-details-container">
           <div class="about-containers">
             <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
+              <img src="./assets/experience.png" alt="Experience icon" class="icon" />
               <h3>Experience</h3>
               <p>1+ years <br />Web Development</p>
             </div>
             <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
+              <img src="./assets/education.png" alt="Education icon" class="icon" />
               <h3>Education</h3>
               <p>Bachelor of Commerce (B.Com)<br />Self-Taught Web Developer</p>
             </div>
           </div>
           <div class="text-container">
             <p>
-              I am a self-taught Web Developer with a Bachelor of Commerce (B.Com) degree. Driven by curiosity and a genuine passion for engineering software, I taught myself full-stack web development from scratch. With hands-on expertise across MongoDB, Express.js, React, and Node.js, I combine strong analytical problem-solving with technical skills to build secure, scalable, and intuitive web applications.
+              I am a self-taught Web Developer with a Bachelor of Commerce (B.Com) degree. Driven by curiosity and a
+              genuine passion for engineering software, I taught myself full-stack web development from scratch. I
+              completed the Neog Camp 2022 batch, where I learned to build secure, scalable, and intuitive web
+              applications with MongoDB, Express.js, React, and Node.js.
             </p>
           </div>
         </div>
       </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
+      <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'" />
     </section>
     <section id="experience">
       <p class="section__text__p1">Explore My</p>
@@ -130,66 +115,42 @@
             <h2 class="experience-sub-title">Frontend Development</h2>
             <div class="article-container">
               <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
                 <div>
                   <h3>React.js</h3>
                   <p>Experienced</p>
                 </div>
               </article>
               <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
                 <div>
                   <h3>JavaScript (ES6+)</h3>
                   <p>Experienced</p>
                 </div>
               </article>
               <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
                 <div>
                   <h3>HTML5</h3>
                   <p>Experienced</p>
                 </div>
               </article>
               <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
                 <div>
                   <h3>CSS3</h3>
                   <p>Experienced</p>
                 </div>
               </article>
               <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
                 <div>
                   <h3>Tailwind CSS</h3>
                   <p>Intermediate</p>
                 </div>
               </article>
               <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
                 <div>
                   <h3>Git & GitHub</h3>
                   <p>Experienced</p>
@@ -201,66 +162,42 @@
             <h2 class="experience-sub-title">Backend & Database</h2>
             <div class="article-container">
               <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
                 <div>
                   <h3>Node.js</h3>
                   <p>Experienced</p>
                 </div>
               </article>
               <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
                 <div>
                   <h3>Express.js</h3>
                   <p>Experienced</p>
                 </div>
               </article>
               <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
                 <div>
                   <h3>MongoDB</h3>
                   <p>Experienced</p>
                 </div>
               </article>
               <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
                 <div>
                   <h3>Mongoose</h3>
                   <p>Experienced</p>
                 </div>
               </article>
               <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
                 <div>
                   <h3>RESTful APIs</h3>
                   <p>Experienced</p>
                 </div>
               </article>
               <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
+                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
                 <div>
                   <h3>Postman</h3>
                   <p>Experienced</p>
@@ -270,137 +207,128 @@
           </div>
         </div>
       </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
+      <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />
     </section>
     <section id="projects">
       <p class="section__text__p1">Browse My Recent</p>
       <h1 class="title">Projects</h1>
       <div class="experience-details-container">
         <div class="about-containers">
+          <!-- NoteSync -->
           <div class="details-container color-container">
             <div class="article-container">
-              <img
-                src="./assets/project-notesync.jpg"
-                alt="NoteSync MERN Project"
-                class="project-img"
-              />
+              <img src="./assets/project-notesync.jpg" alt="NoteSync MERN Project" class="project-img" />
             </div>
             <h2 class="experience-sub-title project-title">NoteSync</h2>
-            <p class="project-desc">Full-Stack MERN Note & Auth App</p>
+            <p class="project-desc">Full-stack MERN note-taking app with user auth, real-time sync, and dark mode.</p>
             <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Itsmebharat00/Mern-Auth-Notes--Antigravity-', '_blank')"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://frontend-woad-seven-cfz5djeagj.vercel.app/', '_blank')"
-              >
+              <button class="btn btn-color-2 project-btn"
+                onclick="window.open('https://frontend-woad-seven-cfz5djeagj.vercel.app/', '_blank')">
                 Live Demo
               </button>
             </div>
           </div>
+
+          <!-- GitHub Stats AI -->
           <div class="details-container color-container">
             <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
+              <div class="project-thumb" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                GitHub Stats AI
+              </div>
             </div>
-            <h2 class="experience-sub-title project-title">Project Two</h2>
-            <p class="project-desc">Interactive Web Application</p>
+            <h2 class="experience-sub-title project-title">GitHub Stats AI</h2>
+            <p class="project-desc">AI-powered GitHub profile analytics and insights dashboard.</p>
             <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Itsmebharat00', '_blank')"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Itsmebharat00', '_blank')"
-              >
+              <button class="btn btn-color-2 project-btn" onclick="window.open('https://githubstatsai.com', '_blank')">
                 Live Demo
               </button>
             </div>
           </div>
+
+          <!-- AnyConvert -->
           <div class="details-container color-container">
             <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
+              <div class="project-thumb" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+                AnyConvert
+              </div>
             </div>
-            <h2 class="experience-sub-title project-title">Project Three</h2>
-            <p class="project-desc">Responsive Dashboard Interface</p>
+            <h2 class="experience-sub-title project-title">AnyConvert</h2>
+            <p class="project-desc">File conversion tool for images, documents, and media.</p>
             <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Itsmebharat00', '_blank')"
-              >
-                Github
+              <button class="btn btn-color-2 project-btn"
+                onclick="window.open('https://anyconvert-e21.pages.dev/', '_blank')">
+                Live Demo
               </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="window.open('https://github.com/Itsmebharat00', '_blank')"
-              >
+            </div>
+          </div>
+
+          <!-- Doctor Demo Clinic -->
+          <div class="details-container color-container">
+            <div class="article-container">
+              <div class="project-thumb" style="background: linear-gradient(135deg, #fc4a1a 0%, #f7b733 100%);">
+                Doctor Demo Clinic
+              </div>
+            </div>
+            <h2 class="experience-sub-title project-title">Doctor Demo Clinic</h2>
+            <p class="project-desc">Clinic appointment booking and patient management demo.</p>
+            <div class="btn-container">
+              <button class="btn btn-color-2 project-btn"
+                onclick="window.open('https://doctor-demo-clinic.vercel.app/', '_blank')">
                 Live Demo
               </button>
             </div>
           </div>
         </div>
       </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
+      <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'" />
     </section>
     <section id="contact">
       <p class="section__text__p1">Get in Touch</p>
       <h1 class="title">Contact Me</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:bharatsingh@gmail.com">bharatsingh@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com" target="_blank">LinkedIn</a></p>
+      <div class="contact-container">
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="How can I help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-color-1">Send Message</button>
+        </form>
+        <div id="form-message" class="form-message"></div>
+        <div class="contact-info-upper-container">
+          <div class="contact-info-container">
+            <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
+            <p><a href="mailto:bharatsingh@gmail.com">bharatsingh@gmail.com</a></p>
+          </div>
+          <div class="contact-info-container">
+            <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon" />
+            <p><a href="https://www.linkedin.com" target="_blank">LinkedIn</a></p>
+          </div>
         </div>
       </div>
     </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-      <p>Copyright &#169; 2026 Bharat Singh. All Rights Reserved.</p>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+  </main>
+  <footer>
+    <nav>
+      <div class="nav-links-container">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <p>Copyright &#169; 2026 Bharat Singh. All Rights Reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
 </html>
