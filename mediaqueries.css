@@ -1,116 +1,101 @@
-@media screen and (max-width: 1400px) {
-  #profile {
-    height: 83vh;
-    margin-bottom: 6rem;
-  }
-  .about-containers {
-    flex-wrap: wrap;
-  }
-  #contact,
-  #projects {
-    height: fit-content;
-  }
-}
+/* ==========================================================================
+   SYNTHETIC VANGUARD — RESPONSIVE BREAKPOINTS
+   ========================================================================== */
 
 @media screen and (max-width: 1200px) {
-  #desktop-nav {
+  .role-badge {
     display: none;
   }
-  #hamburger-nav {
-    display: flex;
+
+  .header-inner,
+  .container,
+  .footer-container {
+    padding-left: 2rem;
+    padding-right: 2rem;
   }
-  #experience,
-  .experience-details-container {
-    margin-top: 2rem;
+
+  .three-col-bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  #profile,
-  .section-container {
-    display: block;
-  }
-  .arrow {
-    display: none;
-  }
-  section,
-  .section-container {
-    height: fit-content;
-  }
-  section {
-    margin: 0 5%;
-  }
-  .section__pic-container {
-    width: 275px;
-    height: 275px;
-    margin: 0 auto 2rem;
-  }
-  .about-containers {
-    margin-top: 0;
+
+  .code-card {
+    grid-column: span 2;
   }
 }
 
-@media screen and (max-width: 800px) {
-  #projects .about-containers {
-    grid-template-columns: 1fr;
-    gap: 1.75rem;
+@media screen and (max-width: 1024px) {
+  .desktop-nav {
+    display: none;
   }
-  #projects .article-container {
-    height: 190px;
-  }
-}
 
-@media screen and (max-width: 600px) {
-  #contact,
-  footer {
-    height: 40vh;
+  .mobile-menu-btn {
+    display: inline-flex;
   }
-  #profile {
-    height: 83vh;
-    margin-bottom: 0;
+
+  .hero-banner,
+  .hero-sidebar,
+  .timeline-card,
+  .terminal-card {
+    grid-column: span 12;
   }
-  article {
-    font-size: 1rem;
-  }
-  footer nav {
-    height: fit-content;
-    margin-bottom: 2rem;
-  }
-  .about-containers,
-  .contact-info-upper-container,
-  .btn-container {
-    flex-wrap: wrap;
-  }
-  .contact-info-container {
-    margin: 0;
-  }
-  .contact-info-container p,
-  .nav-links li a {
-    font-size: 1rem;
-  }
-  .experience-sub-title {
-    font-size: 1.25rem;
-  }
-  .logo {
-    font-size: 1.5rem;
-  }
-  .nav-links {
+
+  .section-header-row {
     flex-direction: column;
-    gap: 0.5rem;
-    text-align: center;
+    align-items: flex-start;
   }
-  .section__pic-container {
-    width: 60vw;
-    height: 60vw;
-    max-width: 275px;
-    max-height: 275px;
-    margin: 0 auto 2rem;
+
+  .projects-header-right {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .projects-summary {
+    text-align: left;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .header-inner,
+  .container,
+  .footer-container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .three-col-bento,
+  .projects-grid,
+  .contact-telemetry-row {
+    grid-template-columns: 1fr;
+  }
+
+  .code-card {
+    grid-column: span 1;
+  }
+
+  .hero-banner,
+  .contact-cta-card {
+    padding: 1.5rem;
+  }
+
+  .cmd-label,
+  .cmd-trigger kbd,
+  .hire-btn {
+    display: none;
+  }
+
+  .pedigree-badge {
+    margin-left: 0;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .metric-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions a,
+  .contact-actions a {
+    width: 100%;
     justify-content: center;
-  }
-  .section__text__p2 {
-    font-size: 1.25rem;
-  }
-  .title {
-    font-size: 2rem;
-  }
-  .text-container {
-    text-align: justify;
   }
 }

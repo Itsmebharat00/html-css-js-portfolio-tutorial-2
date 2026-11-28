@@ -1,334 +1,968 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#131319" />
+    <meta
+      name="description"
+      content="Bharat Singh | Full-Stack Developer (MERN). Self-taught software engineer and Neog Camp 2022 alumnus building scalable full-stack products and MERN applications."
+    />
+    <meta
+      name="keywords"
+      content="Bharat Singh, Full-Stack Developer, MERN, React, Node.js, Express, MongoDB, Portfolio"
+    />
+    <meta property="og:title" content="Bharat Singh | Full-Stack Developer (MERN)" />
+    <meta
+      property="og:description"
+      content="Crafting scalable full-stack products & MERN applications. Self-taught engineer and Neog Camp 2022 alumnus."
+    />
+    <meta property="og:type" content="website" />
+    <title>Bharat Singh | Full-Stack Developer (MERN)</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ff4b89'/%3E%3Cstop offset='50%25' stop-color='%2300eefc'/%3E%3Cstop offset='100%25' stop-color='%232ae500'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23131319'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='26' fill='%23e4e1eb'%3EBS%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          if (saved === "light" || saved === "dark") {
+            document.documentElement.setAttribute("data-theme", saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="style.css?v=20261129d" />
+    <link rel="stylesheet" href="mediaqueries.css?v=20261129d" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Bharat Singh | Web Developer — MERN stack portfolio. Neog Camp 2022 batch alumnus building secure, scalable, and intuitive web applications." />
-  <meta name="keywords" content="Bharat Singh, Web Developer, MERN, React, Node.js, Express, MongoDB, Portfolio" />
-  <meta property="og:title" content="Bharat Singh | Web Developer" />
-  <meta property="og:description"
-    content="Full-stack web developer and Neog Camp 2022 batch alumnus building secure, scalable, and intuitive web applications." />
-  <meta property="og:type" content="website" />
-  <title>Bharat Singh | Web Developer</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="mediaqueries.css" />
-</head>
+    <!-- FIXED HEADER -->
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-left">
+          <a href="#about" class="brand-link">
+            <span class="brand-name">Bharat Singh</span>
+          </a>
+          <div class="role-badge">
+            <span class="pulse-dot pulse-dot--lime" aria-hidden="true"></span>
+            <span>FULL-STACK DEVELOPER (MERN)</span>
+          </div>
+        </div>
 
-<body>
-  <a href="#main-content" class="skip-to-content">Skip to main content</a>
-  <nav id="desktop-nav">
-    <div class="logo">Bharat Singh</div>
-    <button class="theme-toggle" aria-label="Toggle dark mode" onclick="toggleTheme()">
-      <span class="theme-icon">🌙</span>
-    </button>
-    <div>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-  <nav id="hamburger-nav">
-    <div class="logo">Bharat Singh</div>
-    <button class="theme-toggle" aria-label="Toggle dark mode" onclick="toggleTheme()">
-      <span class="theme-icon">🌙</span>
-    </button>
-    <div class="hamburger-menu">
-      <div class="hamburger-icon" onclick="toggleMenu()" aria-label="Toggle menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <div class="menu-links">
-        <li><a href="#about" onclick="toggleMenu()">About</a></li>
-        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-      </div>
-    </div>
-  </nav>
-  <main id="main-content">
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="./assets/bharat-avatar.png" alt="Bharat Singh profile picture" class="profile-pic" />
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title profile-name">Bharat Singh</h1>
-        <p class="section__text__p2">Web Developer</p>
-        <div class="btn-container">
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#about" class="nav-link active" data-section="about">About</a>
+          <a href="#stack" class="nav-link" data-section="stack">Stack</a>
+          <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+          <a href="#journey" class="nav-link" data-section="journey">Journey</a>
+          <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </nav>
+
+        <div class="header-right">
+          <button
+            type="button"
+            id="cmd-open-btn"
+            class="cmd-trigger"
+            aria-label="Open quick command search (Ctrl+K or Cmd+K)"
+            aria-haspopup="dialog"
+            aria-controls="cmd-modal"
+          >
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="4 17 10 11 4 5"></polyline>
+              <line x1="12" y1="19" x2="20" y2="19"></line>
+            </svg>
+            <span class="cmd-label">Search</span>
+            <kbd>⌘K</kbd>
+          </button>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-label="Switch to light mode"
+          >
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <a href="#contact" class="hire-btn">Hire Me</a>
+
+          <div class="avatar-pill" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
           </button>
         </div>
-        <div id="socials-container">
-          <img src="./assets/linkedin.png" alt="My LinkedIn profile" class="icon"
-            onclick="location.href='https://linkedin.com/'" />
-          <img src="./assets/github.png" alt="My Github profile" class="icon"
-            onclick="location.href='https://github.com/Itsmebharat00'" />
-        </div>
       </div>
-    </section>
-    <section id="about">
-      <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img src="./assets/bharat-avatar.png" alt="Bharat Singh profile picture" class="about-pic" />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img src="./assets/experience.png" alt="Experience icon" class="icon" />
-              <h3>Experience</h3>
-              <p>1+ years <br />Web Development</p>
-            </div>
-            <div class="details-container">
-              <img src="./assets/education.png" alt="Education icon" class="icon" />
-              <h3>Education</h3>
-              <p>Bachelor of Commerce (B.Com)<br />Self-Taught Web Developer</p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-              I am a self-taught Web Developer with a Bachelor of Commerce (B.Com) degree. Driven by curiosity and a
-              genuine passion for engineering software, I taught myself full-stack web development from scratch. I
-              completed the Neog Camp 2022 batch, where I learned to build secure, scalable, and intuitive web
-              applications with MongoDB, Express.js, React, and Node.js.
-            </p>
-          </div>
-        </div>
-      </div>
-      <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'" />
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Frontend Development</h2>
-            <div class="article-container">
-              <article>
-                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-                <div>
-                  <h3>React.js</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-                <div>
-                  <h3>JavaScript (ES6+)</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-                <div>
-                  <h3>HTML5</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-                <div>
-                  <h3>CSS3</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-                <div>
-                  <h3>Tailwind CSS</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-                <div>
-                  <h3>Git & GitHub</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Backend & Database</h2>
-            <div class="article-container">
-              <article>
-                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-                <div>
-                  <h3>Node.js</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-                <div>
-                  <h3>Express.js</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-                <div>
-                  <h3>MongoDB</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-                <div>
-                  <h3>Mongoose</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-                <div>
-                  <h3>RESTful APIs</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img src="./assets/checkmark.png" alt="Experience icon" class="icon" />
-                <div>
-                  <h3>Postman</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <!-- NoteSync -->
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img src="./assets/project-notesync.jpg" alt="NoteSync MERN Project" class="project-img" />
-            </div>
-            <h2 class="experience-sub-title project-title">NoteSync</h2>
-            <p class="project-desc">Full-stack MERN note-taking app with user auth, real-time sync, and dark mode.</p>
-            <div class="btn-container">
-              <button class="btn btn-color-2 project-btn"
-                onclick="window.open('https://frontend-woad-seven-cfz5djeagj.vercel.app/', '_blank')">
-                Live Demo
-              </button>
-            </div>
-          </div>
 
-          <!-- GitHub Stats AI -->
-          <div class="details-container color-container">
-            <div class="article-container">
-              <div class="project-thumb" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
-                GitHub Stats AI
-              </div>
-            </div>
-            <h2 class="experience-sub-title project-title">GitHub Stats AI</h2>
-            <p class="project-desc">AI-powered GitHub profile analytics and insights dashboard.</p>
-            <div class="btn-container">
-              <button class="btn btn-color-2 project-btn" onclick="window.open('https://githubstatsai.com', '_blank')">
-                Live Demo
-              </button>
-            </div>
-          </div>
-
-          <!-- AnyConvert -->
-          <div class="details-container color-container">
-            <div class="article-container">
-              <div class="project-thumb" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
-                AnyConvert
-              </div>
-            </div>
-            <h2 class="experience-sub-title project-title">AnyConvert</h2>
-            <p class="project-desc">File conversion tool for images, documents, and media.</p>
-            <div class="btn-container">
-              <button class="btn btn-color-2 project-btn"
-                onclick="window.open('https://anyconvert-e21.pages.dev/', '_blank')">
-                Live Demo
-              </button>
-            </div>
-          </div>
-
-          <!-- Doctor Demo Clinic -->
-          <div class="details-container color-container">
-            <div class="article-container">
-              <div class="project-thumb" style="background: linear-gradient(135deg, #fc4a1a 0%, #f7b733 100%);">
-                Doctor Demo Clinic
-              </div>
-            </div>
-            <h2 class="experience-sub-title project-title">Doctor Demo Clinic</h2>
-            <p class="project-desc">Clinic appointment booking and patient management demo.</p>
-            <div class="btn-container">
-              <button class="btn btn-color-2 project-btn"
-                onclick="window.open('https://doctor-demo-clinic.vercel.app/', '_blank')">
-                Live Demo
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'" />
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
-      <div class="contact-container">
-        <form id="contact-form" class="contact-form" novalidate>
-          <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Your name" required />
-          </div>
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="you@example.com" required />
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="How can I help you?" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-color-1">Send Message</button>
-        </form>
-        <div id="form-message" class="form-message"></div>
-        <div class="contact-info-upper-container">
-          <div class="contact-info-container">
-            <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
-            <p><a href="mailto:bharatsingh@gmail.com">bharatsingh@gmail.com</a></p>
-          </div>
-          <div class="contact-info-container">
-            <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon" />
-            <p><a href="https://www.linkedin.com" target="_blank">LinkedIn</a></p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <nav>
-      <div class="nav-links-container">
-        <ul class="nav-links">
+      <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile navigation" hidden>
+        <ul>
           <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
+          <li><a href="#stack">Stack</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#journey">Journey</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
-    </nav>
-    <p>Copyright &#169; 2026 Bharat Singh. All Rights Reserved.</p>
-  </footer>
-  <script src="script.js"></script>
-</body>
+      </nav>
+    </header>
 
+    <main id="main-content" class="page-main">
+      <div class="ambient-layer" aria-hidden="true">
+        <div class="ambient-orb orb-magenta"></div>
+        <div class="ambient-orb orb-cyan"></div>
+        <div class="ambient-orb orb-lime"></div>
+      </div>
+
+      <div class="container">
+        <!-- SECTION 1: HERO BENTO APPARATUS -->
+        <section id="about" class="hero-grid" aria-label="Hero overview">
+          <!-- Primary Big Banner Bento (8 cols) -->
+          <div class="bento-card hero-banner">
+            <div class="hero-flare" aria-hidden="true"></div>
+            <div class="hero-dots" aria-hidden="true"></div>
+
+            <div class="hero-top">
+              <div class="telemetry-strip">
+                <div class="telemetry-pill">
+                  <span class="pulse-dot pulse-dot--ping" aria-hidden="true"></span>
+                  <span>MERN ARCHITECT · FULL-STACK READY</span>
+                </div>
+                <div class="index-chip">
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                  <span>INDEX: V3.4_PROD</span>
+                </div>
+              </div>
+
+              <h1 class="hero-headline">
+                Crafting <span class="gradient-accent">Scalable</span> Full-Stack Products &amp; MERN Applications.
+              </h1>
+              <p class="hero-lead">
+                Self-taught software engineer with a nontraditional <strong>Bachelor of Commerce (B.Com)</strong> foundation, engineered into a specialized JavaScript builder through the rigorous <strong class="text-cyan">Neog Camp 2022</strong> cohort. Delivering high-throughput interfaces and robust distributed backends.
+              </p>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn-primary-glow">
+                <span>Explore Projects</span>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <polyline points="19 12 12 19 5 12"></polyline>
+                </svg>
+              </a>
+              <a href="#contact" class="btn-secondary-surface">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <polyline points="9 9 6 12 9 15"></polyline>
+                  <polyline points="15 9 18 12 15 15"></polyline>
+                </svg>
+                <span>Initiate Contact</span>
+              </a>
+              <div class="pedigree-badge">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="9 12 11.5 14.5 15.5 9.5"></polyline>
+                </svg>
+                <span>Zero-to-Hero Pedigree</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Status & Realtime Widgets (4 cols) -->
+          <div class="hero-sidebar">
+            <!-- Live Status Card -->
+            <div class="bento-card status-card">
+              <div class="card-meta-row">
+                <span class="meta-lime">
+                  <span class="pulse-dot pulse-dot--lime-solid" aria-hidden="true"></span>
+                  <span>LIVE DISPATCH</span>
+                </span>
+                <span class="meta-muted">NODE_01</span>
+              </div>
+              <div>
+                <h2 class="card-heading-sm">Available for full-time roles &amp; freelance contracts</h2>
+                <p class="card-copy-sm">
+                  Open to high-impact engineering teams, seed-stage builds, and MERN re-platforming.
+                </p>
+              </div>
+              <div class="dispatch-bar">
+                <span class="dispatch-time">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  <span id="current-ist-time">IST (UTC+5:30)</span>
+                </span>
+                <span class="dispatch-ready">READY TO DEPLOY</span>
+              </div>
+            </div>
+
+            <!-- Metric Highlight Row -->
+            <div class="metric-pair">
+              <div class="bento-card metric-box">
+                <div class="card-meta-row">
+                  <span class="meta-muted">VELOCITY</span>
+                  <svg class="icon-pink" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <polyline points="12 7 12 12 15 14"></polyline>
+                  </svg>
+                </div>
+                <div class="metric-main">
+                  <div class="metric-figure">1+ <span class="metric-unit">Yrs</span></div>
+                  <div class="card-copy-sm">Production Web Dev</div>
+                </div>
+                <div class="metric-delta metric-delta--lime">&Delta; 100% Focused execution</div>
+              </div>
+
+              <div class="bento-card metric-box">
+                <div class="card-meta-row">
+                  <span class="meta-muted">COHORT</span>
+                  <svg class="icon-cyan" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 2l3 6 6 .9-4.5 4.3 1.1 6.3L12 16.5 6.4 19.5l1.1-6.3L3 8.9 9 8z"></path>
+                  </svg>
+                </div>
+                <div class="metric-main">
+                  <div class="metric-cohort">Neog Camp</div>
+                  <div class="card-copy-sm">Batch of 2022 Alumnus</div>
+                </div>
+                <div class="metric-delta metric-delta--pink">&Delta; Intensive 6mo bootcamp</div>
+              </div>
+            </div>
+
+            <!-- Transition Badge Card -->
+            <div class="bento-card pivot-card">
+              <div class="pivot-text">
+                <div class="meta-cyan">PIVOTING TRAJECTORY</div>
+                <div class="pivot-title">B.Com &rarr; Full-Stack Software Engineering</div>
+                <div class="card-copy-sm">
+                  Analytical business calculus re-routed into declarative web systems.
+                </div>
+              </div>
+              <div class="pivot-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="17 1 21 5 17 9"></polyline>
+                  <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                  <polyline points="7 23 3 19 7 15"></polyline>
+                  <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 2: TECH STACK & ARCHITECTURE MATRIX -->
+        <section id="stack" class="section-block">
+          <div class="section-header-row">
+            <div>
+              <div class="eyebrow eyebrow--pink">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                <span>SYSTEM HARDWARE &amp; SYNTAX</span>
+              </div>
+              <h2 class="section-headline">Bento Tech Stack &amp; Architecture Matrix</h2>
+            </div>
+            <div class="header-status-note">
+              <span class="pulse-dot pulse-dot--lime-solid" aria-hidden="true"></span>
+              <span>COMPATIBLE WITH REST, GRAPHQL &amp; EVENT LOOPS</span>
+            </div>
+          </div>
+
+          <div class="three-col-bento">
+            <!-- Frontend Cell -->
+            <div class="bento-card stack-card reveal">
+              <div class="stack-top">
+                <div class="card-meta-row">
+                  <span class="meta-cyan">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                      <line x1="8" y1="21" x2="16" y2="21"></line>
+                      <line x1="12" y1="17" x2="12" y2="21"></line>
+                    </svg>
+                    <span>CLIENT ARCHITECTURE</span>
+                  </span>
+                  <span class="meta-muted">L1 COMPONENT LAYER</span>
+                </div>
+                <h3 class="card-heading-sm">Interactive Frontend</h3>
+                <p class="card-copy-sm">
+                  Engineered with clean hooks, functional compositions, modular CSS tokens, and optimal re-rendering cycles.
+                </p>
+                <div class="chip-wrap">
+                  <span class="chip"><span class="chip-dot chip-dot--cyan" aria-hidden="true"></span>React.js</span>
+                  <span class="chip"><span class="chip-dot chip-dot--cyan" aria-hidden="true"></span>JavaScript (ES6+)</span>
+                  <span class="chip">HTML5 / Semantic</span>
+                  <span class="chip">CSS3 Modern Layouts</span>
+                  <span class="chip chip--cyan">Tailwind CSS</span>
+                  <span class="chip">Git &amp; GitHub</span>
+                </div>
+              </div>
+              <div class="progress-wrap">
+                <div class="progress-meta">
+                  <span>React / SPA Specialization</span>
+                  <span class="text-lime">92%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill progress-fill--cyan-pink" style="width: 92%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Backend & Database Cell -->
+            <div class="bento-card stack-card reveal">
+              <div class="stack-top">
+                <div class="card-meta-row">
+                  <span class="meta-pink">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                      <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                      <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                    </svg>
+                    <span>DATA &amp; PROTOCOLS</span>
+                  </span>
+                  <span class="meta-muted">L2 PERSISTENCE LAYER</span>
+                </div>
+                <h3 class="card-heading-sm">Backend &amp; Database</h3>
+                <p class="card-copy-sm">
+                  Asynchronous controllers, JWT authentication pipelines, schema indexing, and resilient middleware structures.
+                </p>
+                <div class="chip-wrap">
+                  <span class="chip chip--lime"><span class="chip-dot chip-dot--lime" aria-hidden="true"></span>Node.js</span>
+                  <span class="chip">Express.js Framework</span>
+                  <span class="chip chip--lime"><span class="chip-dot chip-dot--lime" aria-hidden="true"></span>MongoDB Atlas</span>
+                  <span class="chip">Mongoose ODM</span>
+                  <span class="chip chip--pink">RESTful APIs</span>
+                  <span class="chip">Postman Suite</span>
+                </div>
+              </div>
+              <div class="progress-wrap">
+                <div class="progress-meta">
+                  <span>Async Architecture / ODM</span>
+                  <span class="text-pink">88%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill progress-fill--pink-lime" style="width: 88%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Code Snippet Cell -->
+            <div class="bento-card code-card reveal">
+              <div class="code-header">
+                <div class="traffic-dots" aria-hidden="true">
+                  <span class="tdot tdot--red"></span>
+                  <span class="tdot tdot--cyan"></span>
+                  <span class="tdot tdot--lime"></span>
+                </div>
+                <span class="meta-muted">noteController.js (MERN)</span>
+              </div>
+              <pre class="code-window"><code><span class="c-muted">// Async MERN Controller Blueprint</span>
+<span class="c-pink">export const</span> <span class="c-cyan">createSynchronizedNote</span> = <span class="c-pink">async</span> (req, res) =&gt; {
+  <span class="c-pink">try</span> {
+    <span class="c-pink">const</span> { title, markdown, tags } = req.body;
+    <span class="c-pink">const</span> note = <span class="c-pink">await</span> Note.<span class="c-cyan">create</span>({
+      user: req.userId, title, markdown, tags,
+      <span class="c-lime">lastSyncedAt: Date.now()</span>
+    });
+    <span class="c-cyan">return res.status(201).json({ ok: <span class="c-lime">true</span>, note });</span>
+  } <span class="c-pink">catch</span> (err) {
+    <span class="c-err">res.status(500).json({ error: err.message });</span>
+  }
+};</code></pre>
+              <div class="code-footer">
+                <span class="code-check">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Linted &amp; Production-safe
+                </span>
+                <span class="text-cyan">v18.12.0 LTS</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 3: FEATURED PROJECTS SHOWCASE -->
+        <section id="projects" class="section-block">
+          <div class="section-header-row">
+            <div>
+              <div class="eyebrow eyebrow--cyan">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+                <span>SHIPPED CODEBASES</span>
+              </div>
+              <h2 class="section-headline">Featured Projects Showcase</h2>
+            </div>
+
+            <div class="projects-header-right">
+              <p class="card-copy-sm projects-summary">
+                Hand-crafted MERN setups, real-time client applications, and AI integrations with robust state management.
+              </p>
+              <div class="counter-pill" aria-live="polite">
+                <span class="pulse-dot pulse-dot--lime-solid" aria-hidden="true"></span>
+                <span id="project-counter-badge">Showing 4 of 4 Projects</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tech Stack Filter Pills Bar -->
+          <div class="filter-bar" role="group" aria-label="Filter projects by technology">
+            <button type="button" class="project-filter-pill active" data-filter="all">
+              <span>All Projects</span>
+              <span class="pill-counter">4</span>
+            </button>
+            <button type="button" class="project-filter-pill" data-filter="react">
+              <span class="chip-dot chip-dot--cyan" aria-hidden="true"></span>
+              <span>React / Frontend</span>
+              <span class="pill-counter">4</span>
+            </button>
+            <button type="button" class="project-filter-pill" data-filter="node">
+              <span class="chip-dot chip-dot--lime" aria-hidden="true"></span>
+              <span>Node.js / Express</span>
+              <span class="pill-counter">3</span>
+            </button>
+            <button type="button" class="project-filter-pill" data-filter="mern">
+              <span class="chip-dot chip-dot--pink" aria-hidden="true"></span>
+              <span>MongoDB / MERN</span>
+              <span class="pill-counter">2</span>
+            </button>
+            <button type="button" class="project-filter-pill" data-filter="ai">
+              <span class="chip-dot chip-dot--cyan" aria-hidden="true"></span>
+              <span>AI &amp; Tooling</span>
+              <span class="pill-counter">2</span>
+            </button>
+          </div>
+
+          <!-- 2x2 Bento Grid -->
+          <div id="projects-grid" class="projects-grid">
+            <!-- PROJECT 1: NoteSync -->
+            <article class="bento-card project-card reveal" data-tags="react node express mongodb mern">
+              <div class="project-top">
+                <div class="card-meta-row">
+                  <div class="tag-pair">
+                    <span class="badge badge--pink">Full-Stack MERN</span>
+                    <span class="badge badge--muted">Active Project</span>
+                  </div>
+                  <span class="meta-muted meta-inline">
+                    <span class="chip-dot chip-dot--lime" aria-hidden="true"></span>
+                    REAL-TIME
+                  </span>
+                </div>
+
+                <div class="project-banner">
+                  <img
+                    src="./assets/project-notesync.jpg"
+                    alt="NoteSync full-stack MERN note-taking application dashboard"
+                    class="project-banner-img"
+                    width="1024"
+                    height="1024"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div class="banner-overlay" aria-hidden="true"></div>
+                  <div class="banner-hud">
+                    <span class="hud-chip">JWT Auth Enabled</span>
+                    <span class="hud-chip hud-chip--lime">99.9% Latency &lt; 50ms</span>
+                  </div>
+                  <div class="banner-title">NoteSync App</div>
+                </div>
+
+                <h3 class="card-heading-sm">NoteSync: Cloud Workspace</h3>
+                <p class="card-copy-sm">
+                  Full-stack MERN note-taking ecosystem featuring secure user auth, live real-time sync across sessions, intuitive dark mode toggling, and clean rich markdown editing with zero flicker.
+                </p>
+                <div class="chip-wrap">
+                  <span class="chip">MongoDB</span>
+                  <span class="chip">Express</span>
+                  <span class="chip chip--cyan">React</span>
+                  <span class="chip chip--lime">Node.js</span>
+                </div>
+              </div>
+
+              <div class="project-footer">
+                <a
+                  href="https://github.com/Itsmebharat00/Mern-Auth-Notes--Antigravity-"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-card-ghost"
+                >
+                  Source Code
+                </a>
+                <a
+                  href="https://frontend-woad-seven-cfz5djeagj.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-card-accent btn-card-accent--pink"
+                >
+                  Live Demonstration
+                </a>
+              </div>
+            </article>
+
+            <!-- PROJECT 2: GitHub Stats AI -->
+            <article class="bento-card project-card reveal" data-tags="react ai nextjs tailwind">
+              <div class="project-top">
+                <div class="card-meta-row">
+                  <div class="tag-pair">
+                    <span class="badge badge--cyan">AI Analytics</span>
+                    <span class="badge badge--muted">Next.js Ecosystem</span>
+                  </div>
+                  <span class="meta-muted meta-inline">
+                    <span class="chip-dot chip-dot--cyan" aria-hidden="true"></span>
+                    LLM POWERED
+                  </span>
+                </div>
+
+                <div class="project-banner">
+                  <img
+                    src="./assets/project-github-stats-ai.jpg"
+                    alt="GitHub Stats AI analytics and developer insights dashboard"
+                    class="project-banner-img"
+                    width="1376"
+                    height="768"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div class="banner-overlay" aria-hidden="true"></div>
+                  <div class="banner-hud">
+                    <span class="hud-chip">OpenAI API Engine</span>
+                    <span class="hud-chip hud-chip--cyan">Chart.js Visuals</span>
+                  </div>
+                  <div class="banner-title">GitHub Stats AI</div>
+                </div>
+
+                <h3 class="card-heading-sm">GitHub Stats AI: Profile Insights</h3>
+                <p class="card-copy-sm">
+                  AI-powered GitHub profile analytics console. Ingests commit habits, PR latency, and repository distributions to produce predictive technical assessments and automated developer summaries.
+                </p>
+                <div class="chip-wrap">
+                  <span class="chip">Next.js</span>
+                  <span class="chip chip--cyan">OpenAI API</span>
+                  <span class="chip">Tailwind CSS</span>
+                  <span class="chip">Chart.js</span>
+                </div>
+              </div>
+
+              <div class="project-footer">
+                <a
+                  href="https://github.com/Itsmebharat00"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-card-ghost"
+                >
+                  Source Code
+                </a>
+                <a
+                  href="https://githubstatsai.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-card-accent btn-card-accent--cyan"
+                >
+                  Live Demonstration
+                </a>
+              </div>
+            </article>
+
+            <!-- PROJECT 3: AnyConvert -->
+            <article class="bento-card project-card reveal" data-tags="react node express ai tooling">
+              <div class="project-top">
+                <div class="card-meta-row">
+                  <div class="tag-pair">
+                    <span class="badge badge--lime">Utility Tooling</span>
+                    <span class="badge badge--muted">WASM Optimized</span>
+                  </div>
+                  <span class="meta-muted meta-inline">
+                    <span class="chip-dot chip-dot--lime" aria-hidden="true"></span>
+                    FAST CONVERT
+                  </span>
+                </div>
+
+                <div class="project-banner">
+                  <img
+                    src="./assets/project-anyconvert.jpg"
+                    alt="AnyConvert file conversion interface for images, documents, and media"
+                    class="project-banner-img"
+                    width="1200"
+                    height="896"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div class="banner-overlay" aria-hidden="true"></div>
+                  <div class="banner-hud">
+                    <span class="hud-chip">Media &amp; Documents</span>
+                    <span class="hud-chip hud-chip--lime">Client WebAssembly</span>
+                  </div>
+                  <div class="banner-title">AnyConvert Platform</div>
+                </div>
+
+                <h3 class="card-heading-sm">AnyConvert: Transcoding Suite</h3>
+                <p class="card-copy-sm">
+                  Lightweight, client-first and server-backed media conversion tool for transforming images, documents, audio, and video formats with WebAssembly acceleration and zero privacy leaks.
+                </p>
+                <div class="chip-wrap">
+                  <span class="chip">React</span>
+                  <span class="chip chip--lime">WebAssembly</span>
+                  <span class="chip">Node.js</span>
+                  <span class="chip">Express</span>
+                </div>
+              </div>
+
+              <div class="project-footer">
+                <a
+                  href="https://github.com/Itsmebharat00"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-card-ghost"
+                >
+                  Source Code
+                </a>
+                <a
+                  href="https://anyconvert-e21.pages.dev/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-card-accent btn-card-accent--lime"
+                >
+                  Live Demonstration
+                </a>
+              </div>
+            </article>
+
+            <!-- PROJECT 4: Doctor Demo Clinic -->
+            <article class="bento-card project-card reveal" data-tags="react node express mongodb mern">
+              <div class="project-top">
+                <div class="card-meta-row">
+                  <div class="tag-pair">
+                    <span class="badge badge--pink">Healthcare MERN</span>
+                    <span class="badge badge--muted">Interactive Scheduler</span>
+                  </div>
+                  <span class="meta-muted meta-inline">
+                    <span class="chip-dot chip-dot--pink" aria-hidden="true"></span>
+                    SCHEDULER 2.0
+                  </span>
+                </div>
+
+                <div class="project-banner">
+                  <img
+                    src="./assets/project-doctor-clinic.jpg"
+                    alt="Doctor Demo Clinic appointment booking and patient schedule UI"
+                    class="project-banner-img"
+                    width="1200"
+                    height="896"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div class="banner-overlay" aria-hidden="true"></div>
+                  <div class="banner-hud">
+                    <span class="hud-chip">FullCalendar Integration</span>
+                    <span class="hud-chip hud-chip--pink">Triage Queues</span>
+                  </div>
+                  <div class="banner-title">Doctor Demo Clinic</div>
+                </div>
+
+                <h3 class="card-heading-sm">Doctor Demo Clinic: Schedule Ops</h3>
+                <p class="card-copy-sm">
+                  Full clinic appointment booking and patient schedule management demo. Includes collision-free slot allocation, doctor availability feeds, real-time patient queue displays, and responsive booking modals.
+                </p>
+                <div class="chip-wrap">
+                  <span class="chip chip--pink">MERN Stack</span>
+                  <span class="chip">Tailwind</span>
+                  <span class="chip">FullCalendar</span>
+                  <span class="chip chip--cyan">Mongoose</span>
+                </div>
+              </div>
+
+              <div class="project-footer">
+                <a
+                  href="https://github.com/Itsmebharat00"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-card-ghost"
+                >
+                  Source Code
+                </a>
+                <a
+                  href="https://doctor-demo-clinic.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-card-accent btn-card-accent--pink"
+                >
+                  Live Demonstration
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- SECTION 4: DEVELOPER JOURNEY & TERMINAL BENTO -->
+        <section id="journey" class="section-block">
+          <div class="section-header-row">
+            <div>
+              <div class="eyebrow eyebrow--lime">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <span>DEVELOPER TIMELINE &amp; LOGS</span>
+              </div>
+              <h2 class="section-headline">The Transition: Commerce to Full-Stack</h2>
+            </div>
+            <div class="header-status-note">
+              <span class="text-pink">CLI DIAGNOSTICS READY</span>
+            </div>
+          </div>
+
+          <div class="journey-grid">
+            <!-- Timeline Stepper Bento (7 cols) -->
+            <div class="bento-card timeline-card reveal">
+              <div class="card-meta-row">
+                <span class="meta-cyan">TRAJECTORY MILESTONES</span>
+                <span class="meta-muted">2020 — PRESENT</span>
+              </div>
+
+              <div class="timeline-list">
+                <div class="timeline-item">
+                  <span class="timeline-node timeline-node--muted" aria-hidden="true"></span>
+                  <div class="meta-muted">PHASE 01 · FOUNDATION</div>
+                  <h3 class="timeline-title">Bachelor of Commerce (B.Com) Graduate</h3>
+                  <p class="card-copy-sm">
+                    Graduated with a strong analytical basis in financial modeling and system logic. Driven by boundless curiosity for computational automation, pivoted 100% of spare hours into self-directed computer science foundations.
+                  </p>
+                </div>
+
+                <div class="timeline-item timeline-item--pink">
+                  <span class="timeline-node timeline-node--pink" aria-hidden="true"></span>
+                  <div class="meta-pink">PHASE 02 · IMMERSION</div>
+                  <h3 class="timeline-title timeline-title--pink">Neog Camp 2022 Intensive Program</h3>
+                  <p class="card-copy-sm">
+                    Admitted into Tanay Pratap&rsquo;s renowned boot camp. 6 intense months building dozens of vanilla JS apps, mastering React lifecycle mechanisms, asynchronous data flows, CSS layouts, and full-stack MERN orchestration.
+                  </p>
+                </div>
+
+                <div class="timeline-item timeline-item--lime">
+                  <span class="timeline-node timeline-node--lime" aria-hidden="true"></span>
+                  <div class="meta-lime">PHASE 03 · PRODUCTION RUNTIME</div>
+                  <h3 class="timeline-title">1+ Years Building Production-Grade Web Applications</h3>
+                  <p class="card-copy-sm">
+                    Designing end-to-end full-stack architectures, shipping responsive web apps, authoring maintainable MongoDB schemas, and polishing frictionless UX micro-interactions for modern web users.
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline-footer">
+                <span class="meta-muted">DISCIPLINE: RIGOROUS DAILY COMMITS</span>
+                <span class="meta-lime">CONTINUOUS EVOLUTION</span>
+              </div>
+            </div>
+
+            <!-- Interactive Terminal Bento (5 cols) -->
+            <div class="bento-card terminal-card reveal">
+              <div class="code-header">
+                <div class="traffic-dots" aria-hidden="true">
+                  <span class="tdot tdot--red"></span>
+                  <span class="tdot tdot--cyan"></span>
+                  <span class="tdot tdot--lime"></span>
+                  <span class="term-caption">bash — 80x24</span>
+                </div>
+                <span class="meta-cyan">zsh: node</span>
+              </div>
+
+              <div class="terminal-body">
+                <div class="term-cmd">
+                  <span class="c-lime">guest@bharat-v3:~$</span>
+                  <span>npx bharat-singh</span>
+                </div>
+
+                <div class="term-output">
+                  <div><strong class="c-pink">Bharat Singh</strong> // MERN Architect</div>
+                  <div>---------------------------------------</div>
+                  <div><span class="c-cyan">Degree:</span> B.Com (Analytical Foundation)</div>
+                  <div><span class="c-cyan">Bootcamp:</span> Neog Camp (Cohort of 2022)</div>
+                  <div><span class="c-cyan">Location:</span> India (IST / UTC+5:30)</div>
+                  <div><span class="c-cyan">Core Stack:</span> React, Node.js, Express, MongoDB</div>
+                  <div><span class="c-cyan">GitHub:</span> github.com/Itsmebharat00</div>
+                  <div><span class="c-cyan">Email:</span> bharats3880@gmail.com</div>
+                </div>
+
+                <div class="term-prompt-box">
+                  <label for="cli-input">[TERMINAL_INPUT]: Type &lsquo;help&rsquo;, &lsquo;contact&rsquo;, or &lsquo;stack&rsquo;</label>
+                  <div class="term-input-row">
+                    <span class="c-lime">&gt;</span>
+                    <input
+                      type="text"
+                      id="cli-input"
+                      autocomplete="off"
+                      spellcheck="false"
+                      placeholder="Type contact, stack, or help…"
+                    />
+                  </div>
+                  <div id="cli-response" class="term-response" aria-live="polite"></div>
+                </div>
+              </div>
+
+              <div class="code-footer">
+                <span class="meta-muted">PACKAGES: ZERO VULNERABILITIES</span>
+                <span class="c-pink">EXIT 0</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 5: HIGH-IMPACT CONTACT CTA BENTO -->
+        <section id="contact" class="section-block bento-card contact-cta-card reveal">
+          <div class="contact-glow-pink" aria-hidden="true"></div>
+          <div class="contact-glow-cyan" aria-hidden="true"></div>
+
+          <div class="contact-content">
+            <div class="telemetry-pill">
+              <span class="pulse-dot pulse-dot--pink" aria-hidden="true"></span>
+              <span class="text-pink">COMMUNICATION LINK LIVE</span>
+            </div>
+
+            <h2 class="contact-headline">
+              Let&rsquo;s Build Something Resilient Together.
+            </h2>
+            <p class="hero-lead">
+              Whether you need a dedicated full-stack engineer to take ownership of a MERN architecture, or a resilient developer to accelerate your product sprint — my inbox is open.
+            </p>
+
+            <div class="contact-actions">
+              <a href="mailto:bharats3880@gmail.com" class="btn-primary-glow">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="M22 7l-10 6L2 7"></path>
+                </svg>
+                <span>Send Direct Email</span>
+              </a>
+              <a
+                href="https://github.com/Itsmebharat00"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-secondary-surface"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+                <span>GitHub Profile</span>
+              </a>
+            </div>
+
+            <div class="contact-telemetry-row">
+              <div class="telemetry-item">
+                <span class="chip-dot chip-dot--lime" aria-hidden="true"></span>
+                <span>Typical Response: &lt; 12 Hours</span>
+              </div>
+              <div class="telemetry-item">
+                <span class="chip-dot chip-dot--cyan" aria-hidden="true"></span>
+                <span>Remote-First · Global Hours</span>
+              </div>
+              <div class="telemetry-item">
+                <span class="chip-dot chip-dot--pink" aria-hidden="true"></span>
+                <span>Clean Code &amp; Test Driven</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand-block">
+            <div class="footer-brand-row">
+              <span class="brand-name">Bharat Singh</span>
+              <span class="meta-muted">// portfolio.v3</span>
+            </div>
+            <p class="card-copy-sm">
+              Architecting hyper-performant full-stack systems, reactive MERN architectures, and resilient distributed web consoles.
+            </p>
+          </div>
+
+          <div class="chip-wrap">
+            <span class="chip"><span class="chip-dot chip-dot--lime" aria-hidden="true"></span>MongoDB &amp; Express</span>
+            <span class="chip"><span class="chip-dot chip-dot--cyan" aria-hidden="true"></span>React &amp; Tailwind</span>
+            <span class="chip"><span class="chip-dot chip-dot--pink" aria-hidden="true"></span>Node.js LTS</span>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-status">
+            <div class="local-time-pill">
+              <span class="pulse-dot pulse-dot--lime-solid" aria-hidden="true"></span>
+              <span>LOCAL TIME: <strong class="text-cyan">IST (UTC+5:30)</strong></span>
+            </div>
+            <span class="card-copy-sm">&copy; 2026 Bharat Singh. All systems nominal.</span>
+          </div>
+
+          <div class="footer-links">
+            <a
+              href="https://github.com/Itsmebharat00"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+            <a href="mailto:bharats3880@gmail.com">Email</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- COMMAND PALETTE DIALOG (Powers Search ⌘K button) -->
+    <div id="cmd-modal" class="cmd-modal" role="dialog" aria-modal="true" aria-labelledby="cmd-dialog-title" hidden>
+      <div class="cmd-backdrop" data-close-cmd="true"></div>
+      <div class="cmd-dialog bento-card">
+        <div class="cmd-head">
+          <h2 id="cmd-dialog-title" class="meta-cyan">QUICK_NAVIGATION // COMMANDS</h2>
+          <button type="button" id="cmd-close-btn" class="cmd-close" aria-label="Close command palette">ESC</button>
+        </div>
+        <div class="cmd-list">
+          <a href="#about" class="cmd-item" data-close-cmd="true">Jump to About &amp; Hero</a>
+          <a href="#stack" class="cmd-item" data-close-cmd="true">Jump to Tech Stack Matrix</a>
+          <a href="#projects" class="cmd-item" data-close-cmd="true">Jump to Featured Projects</a>
+          <a href="#journey" class="cmd-item" data-close-cmd="true">Jump to Transition &amp; Terminal</a>
+          <a href="#contact" class="cmd-item" data-close-cmd="true">Jump to Contact</a>
+          <a href="mailto:bharats3880@gmail.com" class="cmd-item">Email bharats3880@gmail.com</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js?v=20261129d"></script>
+  </body>
 </html>
