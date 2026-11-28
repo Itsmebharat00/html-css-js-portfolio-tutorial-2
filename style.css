@@ -1081,8 +1081,50 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.75rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid rgba(53, 52, 59, 0.5);
+}
+
+.code-header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.code-filename {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--on-surface-variant);
+  white-space: nowrap;
+}
+
+.code-copy-btn {
+  padding: 0.22rem 0.55rem;
+  border-radius: 0.45rem;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-high);
+  color: var(--on-surface);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast) var(--ease-standard),
+    border-color var(--dur-fast) var(--ease-standard),
+    color var(--dur-fast) var(--ease-standard);
+}
+
+.code-copy-btn:hover {
+  border-color: var(--secondary);
+  color: var(--secondary);
+}
+
+.code-copy-btn.is-copied {
+  border-color: var(--tertiary);
+  color: var(--tertiary);
 }
 
 .traffic-dots {
@@ -1106,9 +1148,11 @@ a {
   border-radius: 1rem;
   background: var(--surface-low-solid);
   font-family: var(--font-mono);
-  font-size: 11px;
-  line-height: 1.6;
-  overflow-x: auto;
+  font-size: 11.5px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  overflow-x: hidden;
   color: var(--on-surface);
 }
 
@@ -2221,33 +2265,93 @@ a {
   color: #79ff5b;
 }
 
-/* Keep Code & Bash Terminal crisp dark ink consoles on light paper */
+/* Light-mode Code & Terminal Cards match Swiss Paper & Cobalt siblings */
 [data-theme="light"] .code-card,
 [data-theme="light"] .terminal-card {
-  background: #141413;
-  color: #f5f3ee;
-  border: 2px solid #141413;
+  background: #ffffff;
+  color: #141413;
 }
 
-[data-theme="light"] .code-card .meta-muted,
-[data-theme="light"] .terminal-card .meta-muted,
+[data-theme="light"] .code-card .code-header,
+[data-theme="light"] .terminal-card .code-header {
+  border-bottom: 1.5px solid rgba(20, 20, 19, 0.14);
+}
+
+[data-theme="light"] .code-card .code-filename,
 [data-theme="light"] .code-card .code-footer,
+[data-theme="light"] .terminal-card .meta-muted,
 [data-theme="light"] .terminal-card .code-footer,
 [data-theme="light"] .terminal-card .term-caption,
 [data-theme="light"] .terminal-card .term-prompt-box label {
-  color: #c4bed1;
+  color: #4a4842;
 }
+
+[data-theme="light"] .code-card .code-copy-btn {
+  background: #eae6dc;
+  border: 1.5px solid #141413;
+  color: #141413;
+  box-shadow: 2px 2px 0 #141413;
+}
+
+[data-theme="light"] .code-card .code-copy-btn:hover {
+  background: #1d4ed8;
+  border-color: #141413;
+  color: #ffffff;
+}
+
+[data-theme="light"] .code-card .code-copy-btn.is-copied {
+  background: #047857;
+  border-color: #141413;
+  color: #ffffff;
+}
+
+[data-theme="light"] .code-card .code-window,
+[data-theme="light"] .terminal-card .term-output {
+  background: #f5f3ee;
+  border: 1.5px solid #141413;
+  border-radius: 0.75rem;
+  color: #141413;
+}
+
+[data-theme="light"] .code-card .c-muted,
+[data-theme="light"] .terminal-card .c-muted { color: #5c5850; }
+[data-theme="light"] .code-card .c-pink,
+[data-theme="light"] .terminal-card .c-pink { color: #1d4ed8; font-weight: 600; }
+[data-theme="light"] .code-card .c-cyan,
+[data-theme="light"] .terminal-card .c-cyan { color: #c23b22; font-weight: 600; }
+[data-theme="light"] .code-card .c-lime,
+[data-theme="light"] .terminal-card .c-lime { color: #047857; font-weight: 600; }
+[data-theme="light"] .code-card .c-err,
+[data-theme="light"] .terminal-card .c-err { color: #b91c1c; }
 
 [data-theme="light"] .code-card .text-cyan,
 [data-theme="light"] .terminal-card .meta-cyan {
-  color: #7df4ff;
+  color: #1d4ed8;
+  font-weight: 600;
 }
 
-[data-theme="light"] .code-window,
-[data-theme="light"] .term-output,
-[data-theme="light"] .term-input-row {
-  background: #1f1f26;
-  color: #e4e1eb;
+[data-theme="light"] .terminal-card .term-input-row {
+  background: #f5f3ee;
+  border: 1.5px solid #141413;
+  border-radius: 0.5rem;
+}
+
+[data-theme="light"] .terminal-card .term-input-row:focus-within {
+  border-color: #1d4ed8;
+  box-shadow: 2px 2px 0 #1d4ed8;
+}
+
+[data-theme="light"] .terminal-card .term-input-row input {
+  color: #141413;
+}
+
+[data-theme="light"] .terminal-card .term-input-row input::placeholder {
+  color: #5c5850;
+}
+
+[data-theme="light"] .terminal-card .term-response {
+  color: #047857;
+  font-weight: 600;
 }
 
 [data-theme="light"] .project-banner {

@@ -248,6 +248,36 @@ function initThemeToggle() {
   });
 }
 
+function initCodeCopy() {
+  const btn = document.getElementById("copy-code-btn");
+  const codeEl = document.getElementById("stack-code-snippet");
+  if (!btn || !codeEl) return;
+
+  let resetTimer = null;
+  btn.addEventListener("click", async () => {
+    const text = codeEl.textContent || "";
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand("copy");
+      textarea.remove();
+    }
+    btn.textContent = "Copied";
+    btn.classList.add("is-copied");
+    clearTimeout(resetTimer);
+    resetTimer = setTimeout(() => {
+      btn.textContent = "Copy";
+      btn.classList.remove("is-copied");
+    }, 1800);
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initThemeToggle();
   updateISTClock();
@@ -260,4 +290,5 @@ document.addEventListener("DOMContentLoaded", () => {
   initProjectFilters();
   initScrollReveal();
   initCardSpotlight();
+  initCodeCopy();
 });
