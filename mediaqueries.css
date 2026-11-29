@@ -55,11 +55,57 @@
 }
 
 @media screen and (max-width: 768px) {
-  .header-inner,
-  .container,
+  html {
+    scroll-padding-top: 5rem;
+  }
+
+  .page-main {
+    padding-top: 4.25rem;
+  }
+
+  .section-block,
+  .hero-grid {
+    scroll-margin-top: 5rem;
+  }
+
+  .header-inner {
+    height: 4.25rem;
+    padding-left: 1.15rem;
+    padding-right: 1.15rem;
+    gap: 0.5rem;
+  }
+
+  .container {
+    padding: 1.5rem 1.15rem;
+    gap: 2.5rem;
+  }
+
   .footer-container {
-    padding-left: 1.25rem;
-    padding-right: 1.25rem;
+    padding-left: 1.15rem;
+    padding-right: 1.15rem;
+  }
+
+  .header-right {
+    gap: 0.5rem;
+  }
+
+  .cmd-label,
+  .cmd-trigger kbd {
+    display: none;
+  }
+
+  .cmd-trigger {
+    width: 44px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .hire-btn {
+    display: inline-flex;
+    padding: 0 0.95rem;
+    font-size: 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
   }
 
   .three-col-bento,
@@ -77,25 +123,158 @@
     padding: 1.5rem;
   }
 
-  .cmd-label,
-  .cmd-trigger kbd,
-  .hire-btn {
-    display: none;
+  .header-status-note {
+    flex-shrink: 1;
+    flex-wrap: wrap;
+    line-height: 1.5;
+  }
+
+  .banner-hud,
+  .dispatch-bar,
+  .timeline-footer,
+  .code-footer,
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 0.45rem 0.9rem;
+  }
+
+  .filter-bar {
+    padding: 0.4rem;
+    gap: 0.4rem;
+  }
+
+  .project-filter-pill {
+    padding: 0.35rem 0.75rem;
   }
 
   .pedigree-badge {
     margin-left: 0;
   }
+
+  .site-footer {
+    margin-top: 2rem;
+    padding: 2.5rem 0;
+  }
 }
 
 @media screen and (max-width: 480px) {
+  .header-inner {
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+  }
+
+  .container,
+  .footer-container {
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+  }
+
+  .brand-name {
+    font-size: 18px;
+  }
+
+  .header-right {
+    gap: 0.35rem;
+  }
+
+  .avatar-pill {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+  }
+
+  .hire-btn {
+    padding: 0 0.72rem;
+    font-size: 11px;
+  }
+
+  .hero-headline {
+    font-size: clamp(28px, 7.8vw, 36px);
+  }
+
+  .section-headline {
+    font-size: clamp(24px, 6.8vw, 32px);
+  }
+
+  .contact-headline {
+    font-size: clamp(26px, 7vw, 34px);
+  }
+
+  .hero-lead {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .hero-banner,
+  .contact-cta-card,
+  .timeline-card,
+  .terminal-card,
+  .project-card,
+  .stack-card,
+  .code-card {
+    padding: 1.25rem;
+  }
+
+  .project-banner {
+    height: 10.5rem;
+  }
+
+  .timeline-item {
+    padding-left: 1.35rem;
+  }
+
   .metric-pair {
     grid-template-columns: 1fr;
   }
 
+  .metric-figure {
+    font-size: 34px;
+    line-height: 38px;
+  }
+
   .hero-actions a,
-  .contact-actions a {
+  .contact-actions a,
+  .project-footer a {
     width: 100%;
     justify-content: center;
+  }
+
+  .code-header {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .header-inner {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .header-right {
+    gap: 0.3rem;
+  }
+
+  .cmd-trigger,
+  .theme-toggle,
+  .mobile-menu-btn {
+    width: 36px;
+    height: 36px;
+    min-height: 36px;
+  }
+
+  .avatar-pill {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hire-btn {
+    min-height: 36px;
+    padding: 0 0.6rem;
+    font-size: 11px;
+  }
+
+  .brand-name {
+    font-size: 16px;
   }
 }

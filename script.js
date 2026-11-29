@@ -133,7 +133,7 @@ function initCliPrompt() {
     help: "COMMANDS: contact, stack, neog, status, clear",
     contact: "EMAIL: bharats3880@gmail.com | GITHUB: github.com/Itsmebharat00",
     stack: "STACK: React, Node.js, Express, MongoDB, Tailwind, Git",
-    neog: "ALUMNI: Neog Camp 2022 batch, intensive full-stack engineering.",
+    neog: "ALUMNI: Neog Camp alumnus — intensive full-stack engineering.",
     status: "STATUS: Available for full-time engineering roles and contracts.",
   };
 
@@ -235,10 +235,10 @@ function initThemeToggle() {
     }
   };
 
-  sync(html.getAttribute("data-theme") || "dark");
+  sync(html.getAttribute("data-theme") || "light");
 
   btn?.addEventListener("click", () => {
-    const current = html.getAttribute("data-theme") || "dark";
+    const current = html.getAttribute("data-theme") || "light";
     const next = current === "dark" ? "light" : "dark";
     html.setAttribute("data-theme", next);
     try {
